@@ -1,0 +1,25 @@
+# Freefall
+
+**[Play Freefall in your browser](https://earthwisegrounding.github.io/freefall/)**
+
+Race downhill on four trails, from Glacier Run to Razorback’s narrow slate ridge. Take a ramp, pull a trick, and try to beat your best time. Hard mode leaves every turn to you.
+
+[![Razorback at the starting gate](Preview.jpg)](https://earthwisegrounding.github.io/freefall/)
+
+### How to ride
+
+The bike rolls downhill on its own. Brake before tight turns and use short taps to adjust your line.
+
+| Action | Keyboard | Phone |
+| --- | --- | --- |
+| Steer | A / D or left / right arrows | Left thumb arrows |
+| Pedal | W or up arrow | Pedal |
+| Brake | S or down arrow | Brake |
+| Jump | Space | Hop |
+| Whip, tabletop, turnbar | Q, E, F | Tap a trick in the air |
+| Recover after a crash | Enter | Recover |
+| Pause | Esc or P | Pause icon |
+
+Use the phone icon to switch touch controls on or off. Press H at trail selection or tap **Hard** to disable steering and camera guidance. Best times are saved by trail and steering mode in your browser.
+
+The game needs WebGL 2. For offline play, [download the game file](https://raw.githubusercontent.com/earthwisegrounding/freefall/main/index.html) and open it in a desktop browser. The file includes the game, scenery, sound, fonts, and license notices for Three.js, Barlow and Barlow Condensed.
