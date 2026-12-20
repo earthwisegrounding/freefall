@@ -1,6 +1,6 @@
-# Freefall
+# Singletrack Rush
 
-**[Play Freefall in your browser](https://earthwisegrounding.github.io/freefall/)**
+**[Play Singletrack Rush in your browser](https://earthwisegrounding.github.io/freefall/)**
 
 Race downhill on four trails, from Glacier Run to Razorback’s narrow slate ridge. Take a ramp, pull a trick, and try to beat your best time. Hard mode leaves every turn to you.
 
@@ -8,7 +8,7 @@ Race downhill on four trails, from Glacier Run to Razorback’s narrow slate rid
 
 ### How to ride
 
-The bike rolls downhill on its own. Brake before tight turns and use short taps to adjust your line.
+The bike rolls downhill on its own. Brake before tight turns and use short taps to adjust your line. Look for packed dirt in the ruts and loose gravel on the shoulders. Braking and landing on gravel kick up the most dust.
 
 | Action | Keyboard | Phone |
 | --- | --- | --- |
