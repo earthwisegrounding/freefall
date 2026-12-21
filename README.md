@@ -2,9 +2,11 @@
 
 **[Play Singletrack Rush in your browser](https://earthwisegrounding.github.io/freefall/)**
 
-Race downhill on four trails, from Glacier Run to Razorback’s narrow slate ridge. Take a ramp, pull a trick, and try to beat your best time. Hard mode leaves every turn to you.
+Race five downhill trails, from Glacier Run to Razorback’s narrow slate ridge. On **[Cloudbreak](https://earthwisegrounding.github.io/freefall/#freestyle)**, drop 412 m across a 1.64 km bike park at sunset. Cross five narrow timber bridges, ride 15 berms and land tricks on 21 jumps.
 
-[![Razorback at the starting gate](Preview.jpg)](https://earthwisegrounding.github.io/freefall/)
+Line up before you reach the planks. Link tricks on consecutive ramps to build a streak, then see how far you can fly off the final step-down. [Try Cloudbreak in Hard mode](https://earthwisegrounding.github.io/freefall/#freestyle/hard) for fully manual steering.
+
+[![Cloudbreak’s opening bridge at sunset](Preview.jpg)](https://earthwisegrounding.github.io/freefall/#freestyle)
 
 ### How to ride
 
